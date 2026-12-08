@@ -15,7 +15,6 @@
     <types>CatalogRef.Организации</types>
     <types>DocumentRef.ПоступлениеТоваровУслуг</types>
     <types>CatalogRef.ДоговорыКонтрагентов</types>
-    <types>CatalogRef.BKM_ОбслуживаниеКлиентовПрисоединенныеФайлы</types>
     <types>DocumentRef.РеализацияТоваровУслуг</types>
     <types>DocumentRef.ВКМ_ОбслуживаниеКлиентов</types>
     <types>CatalogRef.ИдентификаторыОбъектовМетаданных</types>
