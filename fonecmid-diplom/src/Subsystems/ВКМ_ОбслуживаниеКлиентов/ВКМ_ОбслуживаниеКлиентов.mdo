@@ -13,4 +13,6 @@
   <content>AccumulationRegister.BKM_ВыполненныеКлиентуРаботы</content>
   <content>Catalog.BKM_УведомленияТелеграмБоту</content>
   <content>ScheduledJob.BKM_ОтправкаСообщенийВТелеграм</content>
+  <content>Constant.BKM_НоменклатураАбонентскаяПлата</content>
+  <content>Constant.BKM_НоменклатураРаботыСпециалиста</content>
 </mdclass:Subsystem>
