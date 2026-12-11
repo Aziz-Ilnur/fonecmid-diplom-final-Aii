@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8ca8fe68-2f8f-4c2e-aabc-3ba78ef6379d">
+  <producedTypes>
+    <objectType typeId="0c15492f-f456-4ec2-af37-57ba7cab9505" valueTypeId="88ca8542-29c9-4aa6-a3ad-12211f1e0867"/>
+    <refType typeId="06a71ccc-e491-4c96-ad4e-d16f9e854c0a" valueTypeId="0bf60339-af31-40f6-9aad-5c3747903278"/>
+    <selectionType typeId="094f439f-7e29-4358-ae58-fe7e1e4ef64a" valueTypeId="93b0e81d-be7a-46a1-85f7-7cac18b1dfdc"/>
+    <listType typeId="496429a1-20d3-4d81-8bb3-058fa37334d7" valueTypeId="b47b505c-4d58-4153-94d5-d1f33f843e33"/>
+    <managerType typeId="bc7db33d-3bd2-45c9-bc51-bf1a6d6ceea0" valueTypeId="f89cc4bb-62de-48e1-9acc-23730572ee8f"/>
+  </producedTypes>
+  <name>BKM_УведомленияТелеграмБоту</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уведомления телеграм-боту</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.BKM_УведомленияТелеграмБоту.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.BKM_УведомленияТелеграмБоту.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Уведомление телеграм-боту</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="027009d2-06fa-446e-a19e-19bbecfe2243">
+    <name>ТекстСообщения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст сообщения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

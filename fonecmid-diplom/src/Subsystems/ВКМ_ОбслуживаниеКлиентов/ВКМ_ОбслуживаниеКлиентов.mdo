@@ -11,4 +11,6 @@
   <content>Catalog.ВКМ_Сотрудники</content>
   <content>Document.ВКМ_ОбслуживаниеКлиентов</content>
   <content>AccumulationRegister.BKM_ВыполненныеКлиентуРаботы</content>
+  <content>Catalog.BKM_УведомленияТелеграмБоту</content>
+  <content>ScheduledJob.BKM_ОтправкаСообщенийВТелеграм</content>
 </mdclass:Subsystem>
