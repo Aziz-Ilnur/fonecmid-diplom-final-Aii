@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c7186555-648a-4ea2-9a3d-9ef4652362e0">
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c7186555-648a-4ea2-9a3d-9ef4652362e0">
   <name>ВКМ_ДобавленныеОбъекты</name>
   <synonym>
     <key>ru</key>
@@ -12,6 +12,9 @@
     </pages>
   </help>
   <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>StdPicture.DataCompositionNewNestedScheme</picture>
+  </picture>
   <content>Document.ВКМ_ОбслуживаниеКлиентов</content>
   <content>Catalog.ВКМ_Сотрудники</content>
   <content>Catalog.ВКМ_ОбслуживаниеКлиентовПрисоединенныеФайлы</content>
