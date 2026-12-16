@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ef58a320-2551-493e-9e14-7b3a5138f8ad">
+  <producedTypes>
+    <objectType typeId="be5546b2-2f17-4ff8-be40-6058f0216be5" valueTypeId="09920935-849c-4d9a-9bca-590804efbae4"/>
+    <managerType typeId="333a0b6a-cbb5-496d-ab01-c2596ae49ac8" valueTypeId="bd4c5b7c-b7f6-4dce-b105-7fcbcd4b42a5"/>
+  </producedTypes>
+  <name>BKM_МассовоеСозданиеАктов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Массовое создание актов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.BKM_МассовоеСозданиеАктов.Form.Форма</defaultForm>
+  <attributes uuid="7adc5ae1-55e0-465b-8f53-ea9cb1d65877">
+    <name>Период</name>
+    <synonym>
+      <key>ru</key>
+      <value>Период</value>
+    </synonym>
+    <type>
+      <types>StandardPeriod</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <tabularSections uuid="3f09c2e5-57ba-4a70-88f7-39b8d2e566d0">
+    <producedTypes>
+      <objectType typeId="0c902c1a-46f3-4741-a933-c5560cb0cb2b" valueTypeId="20d4e2e2-e4d6-48f2-8d9e-83dc02ca065f"/>
+      <rowType typeId="2cb828d8-99ec-48fb-89a9-a6365e73011d" valueTypeId="7c70e5fe-2a06-4419-a7d3-a622c9fcf8a2"/>
+    </producedTypes>
+    <name>СписокДоговоровИРеализаций</name>
+    <synonym>
+      <key>ru</key>
+      <value>Список договоров и реализаций</value>
+    </synonym>
+    <attributes uuid="929bd377-0a08-4c53-891e-2249f2a4301e">
+      <name>Договор</name>
+      <synonym>
+        <key>ru</key>
+        <value>Договор</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ДоговорыКонтрагентов</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="93508377-0588-433b-97fe-085d51395e44">
+      <name>Реализация</name>
+      <synonym>
+        <key>ru</key>
+        <value>Реализация</value>
+      </synonym>
+      <type>
+        <types>DocumentRef.РеализацияТоваровУслуг</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <forms uuid="0724f270-8606-4b3e-ab74-c6e96ae85892">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

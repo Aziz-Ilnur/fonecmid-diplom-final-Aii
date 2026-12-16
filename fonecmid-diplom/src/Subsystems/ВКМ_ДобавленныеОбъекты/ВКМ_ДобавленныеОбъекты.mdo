@@ -23,4 +23,5 @@
   <content>ScheduledJob.BKM_ОтправкаСообщенийВТелеграм</content>
   <content>Constant.BKM_НоменклатураАбонентскаяПлата</content>
   <content>Constant.BKM_НоменклатураРаботыСпециалиста</content>
+  <content>DataProcessor.BKM_МассовоеСозданиеАктов</content>
 </mdclass:Subsystem>
