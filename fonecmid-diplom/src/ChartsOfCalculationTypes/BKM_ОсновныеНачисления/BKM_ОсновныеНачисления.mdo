@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCalculationTypes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c3f439b2-8bbe-4daa-aa8c-3b9add5637da">
+  <producedTypes>
+    <objectType typeId="6a82f358-5beb-4616-9b51-561a835bd366" valueTypeId="96db7ca5-aea6-4283-be0a-687515380bb6"/>
+    <refType typeId="78617e75-77cd-4137-9560-80d566c41625" valueTypeId="b1ff39d2-e9be-4d89-9c3b-dd26a5381e62"/>
+    <selectionType typeId="b722d22a-e5ec-45aa-939f-c6e9190d08eb" valueTypeId="b2dc224a-017c-431c-a589-fd6c55c931fd"/>
+    <listType typeId="3ba768d3-1c9a-412e-bca1-825e76e8826b" valueTypeId="bf33e223-83c9-40b6-9445-ef54bb1736d6"/>
+    <managerType typeId="bcd7cd62-6526-4b6e-bd5b-74cd7e1de3b9" valueTypeId="aa7ccce7-eb6d-42f6-b886-9858172707f4"/>
+    <displacingCalculationTypesType typeId="b75ab236-3808-489f-90fc-a99ff55f7104" valueTypeId="79a6f890-0c76-4541-9038-488ccbdefe0a"/>
+    <displacingCalculationTypesRowType typeId="0fae1d27-5294-4efb-935a-1105de050fe2" valueTypeId="8d9f5123-4a72-45a7-aae9-40417f2926d8"/>
+    <baseCalculationTypesType typeId="1e3d2dc9-652e-4572-abfd-de771b776091" valueTypeId="6814a8e7-b993-4fab-9455-133dc2b0fec4"/>
+    <baseCalculationTypesRowType typeId="489f3ee6-641e-4ec0-a8d1-988d2214ad4c" valueTypeId="91c48f91-50de-4ed3-a1b9-5a459b5dfac4"/>
+    <leadingCalculationTypesType typeId="b29cefdf-563a-496f-93c7-55d484b06182" valueTypeId="6ecb9526-eab8-41d8-a509-c3f4e71cfd73"/>
+    <leadingCalculationTypesRowType typeId="633b364e-2f79-4b9c-8c4c-f7e29a3087cb" valueTypeId="bb125f08-3f27-4be0-84e8-ef10dba30556"/>
+  </producedTypes>
+  <name>BKM_ОсновныеНачисления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основные начисления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCalculationTypes.BKM_ОсновныеНачисления.StandardAttribute.Code</inputByString>
+  <inputByString>ChartOfCalculationTypes.BKM_ОсновныеНачисления.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Оснавное начисление</value>
+  </objectPresentation>
+  <codeLength>9</codeLength>
+  <descriptionLength>40</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <dependenceOnCalculationTypes>OnActionPeriod</dependenceOnCalculationTypes>
+  <baseCalculationTypes>ChartOfCalculationTypes.BKM_ОсновныеНачисления</baseCalculationTypes>
+  <baseCalculationTypes>ChartOfCalculationTypes.BKM_ДополнительныеНачисления</baseCalculationTypes>
+  <actionPeriodUse>true</actionPeriodUse>
+  <predefined>
+    <items id="2667b57c-fb7e-4532-8c15-670640bf31bd">
+      <name>Оклад</name>
+      <description>Оклад</description>
+      <code xsi:type="core:StringValue">
+        <value>0</value>
+      </code>
+      <displaced>ChartOfCalculationTypes.BKM_ОсновныеНачисления.Отпуск</displaced>
+    </items>
+    <items id="6f6d136e-1b74-4ff1-bc9f-1dc895104497">
+      <name>Отпуск</name>
+      <description>Отпуск</description>
+      <code xsi:type="core:StringValue">
+        <value>1</value>
+      </code>
+      <base>ChartOfCalculationTypes.BKM_ОсновныеНачисления.Оклад</base>
+      <base>ChartOfCalculationTypes.BKM_ДополнительныеНачисления.ПремияПроцентом</base>
+      <base>ChartOfCalculationTypes.BKM_ДополнительныеНачисления.ПремияФиксированная</base>
+      <leading>ChartOfCalculationTypes.BKM_ОсновныеНачисления.Оклад</leading>
+      <leading>ChartOfCalculationTypes.BKM_ДополнительныеНачисления.ПремияПроцентом</leading>
+      <leading>ChartOfCalculationTypes.BKM_ДополнительныеНачисления.ПремияФиксированная</leading>
+    </items>
+  </predefined>
+</mdclass:ChartOfCalculationTypes>

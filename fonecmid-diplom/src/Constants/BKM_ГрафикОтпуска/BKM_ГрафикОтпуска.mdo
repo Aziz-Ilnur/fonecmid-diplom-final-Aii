@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c9561df8-536f-48eb-a54b-dac2036e2fac">
+  <producedTypes>
+    <managerType typeId="0bc8cd10-c15d-4046-b339-e300ed3bb92a" valueTypeId="52f70967-7e9f-4264-8b33-4b95d098cde9"/>
+    <valueManagerType typeId="33b78cc1-0af9-4923-874b-05f0995d4519" valueTypeId="265a2321-9103-48cd-a3f6-5a7e33b7905d"/>
+    <valueKeyType typeId="00cdd661-8361-4948-abde-0a795011dd18" valueTypeId="6a40a687-6c68-4177-aaab-a224fc536f63"/>
+  </producedTypes>
+  <name>BKM_ГрафикОтпуска</name>
+  <synonym>
+    <key>ru</key>
+    <value>График отпуска</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.BKM_ГрафикиРабот</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CalculationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bfe87127-220c-421a-9c1a-8ab7105cf11d">
+  <producedTypes>
+    <selectionType typeId="33fe2eed-410d-451d-b62a-adb51bccc92e" valueTypeId="c1564710-4f70-4ba1-89d1-c0f54c9420de"/>
+    <listType typeId="62909068-08dc-4490-be9b-989aa20cf9ce" valueTypeId="75f0d987-fd54-4a88-a120-413d89c40b8d"/>
+    <managerType typeId="914da89f-5dc8-45d4-9420-2adad48218b9" valueTypeId="c3f3c31e-8626-4db5-9ba2-6ec5b8d3152e"/>
+    <recordSetType typeId="64810472-e670-43e0-bb3d-c1b276b3d8fd" valueTypeId="134211c2-1fe5-4017-bf3e-c036d09bca7d"/>
+    <recordKeyType typeId="626bbfc2-bad3-45dc-8cce-5a1b2d269466" valueTypeId="b6483ba1-3602-413c-a129-bf062a43943a"/>
+    <recordType typeId="fdef1dab-ef8e-44ff-845d-5454bbe6c750" valueTypeId="dd5dc95c-b563-4dc8-ba35-1bc8d63496d7"/>
+    <recalcsType typeId="77eda8a4-9a26-4bcf-a775-71fc6e4c931f" valueTypeId="525364c1-5b40-4784-b525-860d96bbafe6"/>
+  </producedTypes>
+  <name>BKM_ОсновныеНачисления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основные начисления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <periodicity>Month</periodicity>
+  <actionPeriod>true</actionPeriod>
+  <basePeriod>true</basePeriod>
+  <schedule>InformationRegister.BKM_ГрафикиРабот</schedule>
+  <scheduleValue>InformationRegister.BKM_ГрафикиРабот.Resource.Значение</scheduleValue>
+  <scheduleDate>InformationRegister.BKM_ГрафикиРабот.Dimension.Дата</scheduleDate>
+  <chartOfCalculationTypes>ChartOfCalculationTypes.BKM_ОсновныеНачисления</chartOfCalculationTypes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="0569dd66-fabd-4a1b-ac4a-3f4df2cac012">
+    <name>Результат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="1930af25-a746-4db5-816d-f2e14ad83212">
+    <name>ОтработаноДней</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отработано дней</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <attributes uuid="c95ba152-6778-4abe-9c8b-7c71ffb7900c">
+    <name>Показатель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Показатель</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <attributes uuid="79bc47c6-34ed-4763-bc4a-9ba4db35c2aa">
+    <name>ГрафикРабот</name>
+    <synonym>
+      <key>ru</key>
+      <value>График работ</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.BKM_ГрафикиРабот</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <dimensions uuid="151d29e9-4b3e-43cb-b9e5-7545eed0688d">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВКМ_Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </dimensions>
+</mdclass:CalculationRegister>

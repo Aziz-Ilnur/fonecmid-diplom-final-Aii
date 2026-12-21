@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="692ef0f0-bc93-43ae-bc61-ed4ab5f094ac">
+  <producedTypes>
+    <objectType typeId="1b95dee7-80a1-4625-9bbd-3c5deacf8362" valueTypeId="cbb263fc-b457-4878-966f-7641e371292c"/>
+    <refType typeId="03565a26-53dd-4beb-8c69-5757bb870e11" valueTypeId="8ba6eb35-e79d-4407-840f-90ac0f05f61c"/>
+    <selectionType typeId="840ca2fa-f19c-434e-9dfa-1cb9cd30d2d9" valueTypeId="f8448a2e-5ee3-4bac-807b-73b75569b238"/>
+    <listType typeId="1e070b66-d4e3-4efe-946d-0b53dcf69cc3" valueTypeId="5b6efce2-3994-45b6-9beb-d8f53ee31897"/>
+    <managerType typeId="4820008a-635c-40b2-b86c-39607f397cca" valueTypeId="26826cea-dc6f-45fb-b771-33486d1fdbbd"/>
+  </producedTypes>
+  <name>BKM_ГрафикиРабот</name>
+  <synonym>
+    <key>ru</key>
+    <value>Графики работ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.BKM_ГрафикиРабот.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.BKM_ГрафикиРабот.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>График работы</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
