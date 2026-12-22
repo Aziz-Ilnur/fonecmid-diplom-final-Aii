@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4cd95a3a-95f8-45ec-a5f2-0d53759578e4">
+  <producedTypes>
+    <selectionType typeId="d7ddf78c-5136-4f14-a7c4-751bc5d80a26" valueTypeId="854d40e2-08ab-4613-b020-64787871c62f"/>
+    <listType typeId="3d983b58-1250-44df-8464-7f25901cf21b" valueTypeId="763b6533-1754-42fd-9674-568119217f46"/>
+    <managerType typeId="9439f4f9-8f61-4964-97c5-70e304ef7c73" valueTypeId="cd178b51-1fdb-4b52-ad6b-0e7d0ae3d331"/>
+    <recordSetType typeId="103eedf3-0a3d-42fb-9736-b36dbe476f1c" valueTypeId="174c1d3d-aeee-4351-b930-14573f40daeb"/>
+    <recordKeyType typeId="4a161df5-bcfe-4e8a-b0d9-f31c06ecf9e3" valueTypeId="29c9531b-04c3-4781-a361-81a04704cbe8"/>
+    <recordType typeId="a00b3036-2721-4b6a-83e8-0c9bde412724" valueTypeId="b359edbf-89b1-4ceb-93d5-f1e3bfdedcd5"/>
+    <recordManagerType typeId="bdb7fcb7-45f5-4f0e-a949-54171f3a262c" valueTypeId="4b9a9dde-4e24-47e4-90fc-50cc86e9bcdb"/>
+  </producedTypes>
+  <name>BKM_СведенияОбОтпусках</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сведения об отпусках</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Year</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Сведения об отпуске</value>
+  </recordPresentation>
+  <resources uuid="d9c5f8e1-c135-42a8-a8f1-3d375431e1e8">
+    <name>ПлановаяПродолжительностьОтпуска</name>
+    <synonym>
+      <key>ru</key>
+      <value>Плановая продолжительность отпуска</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="d91471dd-1925-457b-aa9b-175613beb51f">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВКМ_Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="f37a4e00-e35c-4b05-a9d2-881d0dd37772">
+    <name>Год</name>
+    <synonym>
+      <key>ru</key>
+      <value>Год</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

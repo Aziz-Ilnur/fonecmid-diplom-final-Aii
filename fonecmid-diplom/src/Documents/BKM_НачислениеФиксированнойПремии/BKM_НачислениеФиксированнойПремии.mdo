@@ -34,6 +34,7 @@
   <defaultObjectForm>Document.BKM_НачислениеФиксированнойПремии.Form.ФормаДокумента</defaultObjectForm>
   <registerRecords>CalculationRegister.BKM_ДополнительныеНачисления</registerRecords>
   <registerRecords>CalculationRegister.BKM_Удержания</registerRecords>
+  <registerRecords>AccumulationRegister.BKM_ВзаиморасчетыССотрудниками</registerRecords>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
   <attributes uuid="3b206475-deab-4d67-89cb-98b37940f939">

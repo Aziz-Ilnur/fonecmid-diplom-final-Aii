@@ -33,6 +33,7 @@
   <registerRecords>CalculationRegister.BKM_ДополнительныеНачисления</registerRecords>
   <registerRecords>CalculationRegister.BKM_Удержания</registerRecords>
   <registerRecords>AccumulationRegister.BKM_ВыполненныеСотрудникомРаботы</registerRecords>
+  <registerRecords>AccumulationRegister.BKM_ВзаиморасчетыССотрудниками</registerRecords>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
   <attributes uuid="86fb3f8d-30fe-4e56-8b81-863f02bfa805">

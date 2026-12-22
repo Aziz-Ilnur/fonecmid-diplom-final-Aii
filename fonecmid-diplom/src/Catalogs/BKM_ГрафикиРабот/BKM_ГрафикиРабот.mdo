@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="692ef0f0-bc93-43ae-bc61-ed4ab5f094ac">
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="692ef0f0-bc93-43ae-bc61-ed4ab5f094ac">
   <producedTypes>
     <objectType typeId="1b95dee7-80a1-4625-9bbd-3c5deacf8362" valueTypeId="cbb263fc-b457-4878-966f-7641e371292c"/>
     <refType typeId="03565a26-53dd-4beb-8c69-5757bb870e11" valueTypeId="8ba6eb35-e79d-4407-840f-90ac0f05f61c"/>
@@ -32,6 +32,15 @@
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
   <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="16f45dc5-9802-49c4-8838-22d433b19a1c">
+      <name>ОтпускКалендарныеДни</name>
+      <description>Отпуск календарные дни</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+  </predefined>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
 </mdclass:Catalog>
