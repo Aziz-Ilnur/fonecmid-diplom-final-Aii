@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="441219ba-35dc-46dd-8b5f-9c62ab7f0508">
+  <name>BKM_ИспользованиеОбработкиЗаполнениеГрафикаРабот</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использование обработки заполнение графика работ</value>
+  </synonym>
+</mdclass:Role>

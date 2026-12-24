@@ -109,10 +109,10 @@
     <legendIsInit>true</legendIsInit>
     <chartIsInit>true</chartIsInit>
     <elementsChart>
-      <left>0</left>
-      <right>0.167199999999999987521093203</right>
-      <top>0</top>
-      <bottom>0</bottom>
+      <left>-0.014144271570014143452054256</left>
+      <right>0.181046676096181080595215462</right>
+      <top>-0.014144271570014143452054256</top>
+      <bottom>-0.003759398496240518028344013</bottom>
     </elementsChart>
     <elementsLegend>
       <left>0.832799999999999984723331181</left>

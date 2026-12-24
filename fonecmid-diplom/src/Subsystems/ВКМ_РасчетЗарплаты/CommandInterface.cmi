@@ -38,6 +38,7 @@
       <commands>Document.BKM_НачислениеЗаработнойПлаты.StandardCommand.OpenList</commands>
       <commands>Document.BKM_НачислениеФиксированнойПремии.StandardCommand.OpenList</commands>
       <commands>Document.BKM_ВыплатаЗарплаты.StandardCommand.OpenList</commands>
+      <commands>Document.ВКМ_ГрафикОтпусков.StandardCommand.OpenList</commands>
     </placementFragments>
     <placementFragments>
       <group>CommandGroup.BKM_РегистрыНакопления</group>
@@ -53,6 +54,7 @@
       <group>CommandGroup.ВКМ_РегистрыСведений</group>
       <commands>InformationRegister.BKM_ГрафикиРабот.StandardCommand.OpenList</commands>
       <commands>InformationRegister.BKM_УсловияОплатыСотрудников.StandardCommand.OpenList</commands>
+      <commands>InformationRegister.BKM_СведенияОбОтпусках.StandardCommand.OpenList</commands>
     </placementFragments>
     <placementFragments>
       <group>CommandGroup.ВКМ_РегистрыРасчета</group>
@@ -71,6 +73,7 @@
       <commands>Document.BKM_НачислениеЗаработнойПлаты.StandardCommand.OpenList</commands>
       <commands>Document.BKM_НачислениеФиксированнойПремии.StandardCommand.OpenList</commands>
       <commands>Document.BKM_ВыплатаЗарплаты.StandardCommand.OpenList</commands>
+      <commands>Document.ВКМ_ГрафикОтпусков.StandardCommand.OpenList</commands>
     </orderFragments>
     <orderFragments>
       <group>CommandGroup.BKM_РегистрыНакопления</group>
@@ -86,6 +89,7 @@
       <group>CommandGroup.ВКМ_РегистрыСведений</group>
       <commands>InformationRegister.BKM_ГрафикиРабот.StandardCommand.OpenList</commands>
       <commands>InformationRegister.BKM_УсловияОплатыСотрудников.StandardCommand.OpenList</commands>
+      <commands>InformationRegister.BKM_СведенияОбОтпусках.StandardCommand.OpenList</commands>
     </orderFragments>
     <orderFragments>
       <group>CommandGroup.ВКМ_РегистрыРасчета</group>

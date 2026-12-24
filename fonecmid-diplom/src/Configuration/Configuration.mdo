@@ -19,7 +19,7 @@
   <defaultRoles>Role.АдминистраторСистемы</defaultRoles>
   <defaultRoles>Role.ИнтерактивноеОткрытиеВнешнихОтчетовИОбработок</defaultRoles>
   <vendor>ООО Нетология</vendor>
-  <version>1.0.1.2</version>
+  <version>1.0.1.3</version>
   <reportsVariantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</reportsVariantsStorage>
   <defaultReportForm>CommonForm.ФормаОтчета</defaultReportForm>
   <defaultReportVariantForm>CommonForm.ФормаВариантаОтчета</defaultReportVariantForm>
@@ -629,6 +629,11 @@
   <roles>Role.BKM_ДобавлениеИзменениеДокументаОбслуживанияКлиентов</roles>
   <roles>Role.BKM_ДобавлениеИзменениеДокументаРеализацияТоваровИУслуг</roles>
   <roles>Role.BKM_ИспользованиеОбработкиМассовоеСозданиеАктов</roles>
+  <roles>Role.BKM_ДобавлениеИзменениеДокументаНачисленияЗаработнойПлаты</roles>
+  <roles>Role.BKM_ДобавлениеИзменениеДокументаВыплатаЗарплаты</roles>
+  <roles>Role.BKM_ДобавлениеИзменениеДокументаГрафикОтпусков</roles>
+  <roles>Role.BKM_ИспользованиеОбработкиЗаполнениеГрафикаРабот</roles>
+  <roles>Role.BKM_ДобавлениеИзменениеДокументаНачисленияФиксированнойПремии</roles>
   <commonTemplates>CommonTemplate.ДанныеПечатиОбщиеРеквизиты</commonTemplates>
   <commonTemplates>CommonTemplate.ДанныеПечатиРегистрСимволов</commonTemplates>
   <commonTemplates>CommonTemplate.ИнструкцияКакВыполнитьНастройкуМакетаOfficeOpen</commonTemplates>

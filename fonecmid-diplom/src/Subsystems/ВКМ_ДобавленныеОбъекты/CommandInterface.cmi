@@ -7,43 +7,117 @@
         <common>true</common>
       </visible>
     </visibilityFragments>
+    <visibilityFragments>
+      <command>AccumulationRegister.BKM_ВзаиморасчетыССотрудниками.StandardCommand.OpenList</command>
+      <visible>
+        <common>true</common>
+      </visible>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>AccumulationRegister.BKM_ВыполненныеСотрудникомРаботы.StandardCommand.OpenList</command>
+      <visible>
+        <common>true</common>
+      </visible>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>CalculationRegister.BKM_ДополнительныеНачисления.StandardCommand.OpenList</command>
+      <visible>
+        <common>true</common>
+      </visible>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>CalculationRegister.BKM_ОсновныеНачисления.StandardCommand.OpenList</command>
+      <visible>
+        <common>true</common>
+      </visible>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>CalculationRegister.BKM_Удержания.StandardCommand.OpenList</command>
+      <visible>
+        <common>true</common>
+      </visible>
+    </visibilityFragments>
   </commandsVisibility>
   <commandsPlacement>
     <placementFragments>
       <group>CommandGroup.BKM_Документы</group>
       <commands>Document.ВКМ_ОбслуживаниеКлиентов.StandardCommand.OpenList</commands>
+      <commands>Document.BKM_ВыплатаЗарплаты.StandardCommand.OpenList</commands>
+      <commands>Document.ВКМ_ГрафикОтпусков.StandardCommand.OpenList</commands>
+      <commands>Document.BKM_НачислениеЗаработнойПлаты.StandardCommand.OpenList</commands>
+      <commands>Document.BKM_НачислениеФиксированнойПремии.StandardCommand.OpenList</commands>
     </placementFragments>
     <placementFragments>
       <group>CommandGroup.BKM_Справочники</group>
       <commands>Catalog.ВКМ_Сотрудники.StandardCommand.OpenList</commands>
       <commands>Catalog.BKM_УведомленияТелеграмБоту.StandardCommand.OpenList</commands>
+      <commands>Catalog.BKM_ГрафикиРабот.StandardCommand.OpenList</commands>
     </placementFragments>
     <placementFragments>
       <group>CommandGroup.BKM_РегистрыНакопления</group>
       <commands>AccumulationRegister.BKM_ВыполненныеКлиентуРаботы.StandardCommand.OpenList</commands>
+      <commands>AccumulationRegister.BKM_ВзаиморасчетыССотрудниками.StandardCommand.OpenList</commands>
+      <commands>AccumulationRegister.BKM_ВыполненныеСотрудникомРаботы.StandardCommand.OpenList</commands>
     </placementFragments>
     <placementFragments>
       <group>CommandGroup.BKM_Обработки</group>
       <commands>DataProcessor.BKM_МассовоеСозданиеАктов.StandardCommand.Open</commands>
+      <commands>DataProcessor.BKM_ЗаполнениеГрафикаРабот.StandardCommand.Open</commands>
+    </placementFragments>
+    <placementFragments>
+      <group>CommandGroup.ВКМ_РегистрыСведений</group>
+      <commands>InformationRegister.BKM_ГрафикиРабот.StandardCommand.OpenList</commands>
+      <commands>InformationRegister.BKM_СведенияОбОтпусках.StandardCommand.OpenList</commands>
+      <commands>InformationRegister.BKM_УсловияОплатыСотрудников.StandardCommand.OpenList</commands>
+    </placementFragments>
+    <placementFragments>
+      <group>CommandGroup.ВКМ_РегистрыРасчета</group>
+      <commands>CalculationRegister.BKM_ДополнительныеНачисления.StandardCommand.OpenList</commands>
+      <commands>CalculationRegister.BKM_ОсновныеНачисления.StandardCommand.OpenList</commands>
+      <commands>CalculationRegister.BKM_Удержания.StandardCommand.OpenList</commands>
+      <commands>ChartOfCalculationTypes.BKM_ДополнительныеНачисления.StandardCommand.OpenList</commands>
+      <commands>ChartOfCalculationTypes.BKM_ОсновныеНачисления.StandardCommand.OpenList</commands>
     </placementFragments>
   </commandsPlacement>
   <commandsOrder>
     <orderFragments>
       <group>CommandGroup.BKM_Документы</group>
       <commands>Document.ВКМ_ОбслуживаниеКлиентов.StandardCommand.OpenList</commands>
+      <commands>Document.BKM_ВыплатаЗарплаты.StandardCommand.OpenList</commands>
+      <commands>Document.ВКМ_ГрафикОтпусков.StandardCommand.OpenList</commands>
+      <commands>Document.BKM_НачислениеЗаработнойПлаты.StandardCommand.OpenList</commands>
+      <commands>Document.BKM_НачислениеФиксированнойПремии.StandardCommand.OpenList</commands>
     </orderFragments>
     <orderFragments>
       <group>CommandGroup.BKM_Справочники</group>
       <commands>Catalog.ВКМ_Сотрудники.StandardCommand.OpenList</commands>
       <commands>Catalog.BKM_УведомленияТелеграмБоту.StandardCommand.OpenList</commands>
+      <commands>Catalog.BKM_ГрафикиРабот.StandardCommand.OpenList</commands>
     </orderFragments>
     <orderFragments>
       <group>CommandGroup.BKM_РегистрыНакопления</group>
       <commands>AccumulationRegister.BKM_ВыполненныеКлиентуРаботы.StandardCommand.OpenList</commands>
+      <commands>AccumulationRegister.BKM_ВзаиморасчетыССотрудниками.StandardCommand.OpenList</commands>
+      <commands>AccumulationRegister.BKM_ВыполненныеСотрудникомРаботы.StandardCommand.OpenList</commands>
     </orderFragments>
     <orderFragments>
       <group>CommandGroup.BKM_Обработки</group>
+      <commands>DataProcessor.BKM_ЗаполнениеГрафикаРабот.StandardCommand.Open</commands>
       <commands>DataProcessor.BKM_МассовоеСозданиеАктов.StandardCommand.Open</commands>
+    </orderFragments>
+    <orderFragments>
+      <group>CommandGroup.ВКМ_РегистрыСведений</group>
+      <commands>InformationRegister.BKM_ГрафикиРабот.StandardCommand.OpenList</commands>
+      <commands>InformationRegister.BKM_СведенияОбОтпусках.StandardCommand.OpenList</commands>
+      <commands>InformationRegister.BKM_УсловияОплатыСотрудников.StandardCommand.OpenList</commands>
+    </orderFragments>
+    <orderFragments>
+      <group>CommandGroup.ВКМ_РегистрыРасчета</group>
+      <commands>CalculationRegister.BKM_ДополнительныеНачисления.StandardCommand.OpenList</commands>
+      <commands>CalculationRegister.BKM_ОсновныеНачисления.StandardCommand.OpenList</commands>
+      <commands>CalculationRegister.BKM_Удержания.StandardCommand.OpenList</commands>
+      <commands>ChartOfCalculationTypes.BKM_ДополнительныеНачисления.StandardCommand.OpenList</commands>
+      <commands>ChartOfCalculationTypes.BKM_ОсновныеНачисления.StandardCommand.OpenList</commands>
     </orderFragments>
   </commandsOrder>
 </cmi:CommandInterface>
