@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="03206492-4ea6-4f31-a345-ec7a35d141a3">
+  <producedTypes>
+    <objectType typeId="2b81b7ee-1b1c-4d21-a34d-07994997f9f2" valueTypeId="8ec38eb8-4d37-407c-918c-b99c09bd6168"/>
+    <managerType typeId="3979f8ac-dadb-408a-8be5-91487b9666f8" valueTypeId="df1ac476-8228-48df-9e7b-2420fce244f2"/>
+  </producedTypes>
+  <name>BKM_ВыработкаCпециалистов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выработка cпециалистов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.BKM_ВыработкаCпециалистов.Template.Макет</mainDataCompositionSchema>
+  <templates uuid="8c211c9c-148a-4536-92a4-6bde1caa18f2">
+    <name>Макет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

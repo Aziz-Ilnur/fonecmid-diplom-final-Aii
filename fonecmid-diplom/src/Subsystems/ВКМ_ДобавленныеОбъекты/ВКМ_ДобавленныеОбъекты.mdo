@@ -43,4 +43,6 @@
   <content>Document.BKM_ВыплатаЗарплаты</content>
   <content>Document.ВКМ_ГрафикОтпусков</content>
   <content>InformationRegister.BKM_СведенияОбОтпусках</content>
+  <content>Report.BKM_ВыработкаCпециалистов</content>
+  <content>Report.BKM_АнализВыставленныхАктов</content>
 </mdclass:Subsystem>
