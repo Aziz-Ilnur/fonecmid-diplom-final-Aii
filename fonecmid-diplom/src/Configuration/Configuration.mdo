@@ -636,6 +636,7 @@
   <roles>Role.BKM_ДобавлениеИзменениеДокументаНачисленияФиксированнойПремии</roles>
   <roles>Role.BKM_ИспользованиеОтчетаВыработкаСпециалистов</roles>
   <roles>Role.BKM_ИспользованиеОтчетаАнализВыставленныхАктов</roles>
+  <roles>Role.BKM_ИспользованиеОтчетаАнализРасчетыССотрудниками</roles>
   <commonTemplates>CommonTemplate.ДанныеПечатиОбщиеРеквизиты</commonTemplates>
   <commonTemplates>CommonTemplate.ДанныеПечатиРегистрСимволов</commonTemplates>
   <commonTemplates>CommonTemplate.ИнструкцияКакВыполнитьНастройкуМакетаOfficeOpen</commonTemplates>
@@ -1317,6 +1318,8 @@
   <reports>Report.УниверсальныйОтчет</reports>
   <reports>Report.BKM_ВыработкаCпециалистов</reports>
   <reports>Report.BKM_АнализВыставленныхАктов</reports>
+  <reports>Report.BKM_РасчетыССотрудниками</reports>
+  <reports>Report.BKM_РасходЗапланированныхОтпусков</reports>
   <dataProcessors>DataProcessor.АвтоматическоеИзвлечениеТекстов</dataProcessors>
   <dataProcessors>DataProcessor.ВводКонтактнойИнформации</dataProcessors>
   <dataProcessors>DataProcessor.ГрупповоеИзменениеРеквизитов</dataProcessors>

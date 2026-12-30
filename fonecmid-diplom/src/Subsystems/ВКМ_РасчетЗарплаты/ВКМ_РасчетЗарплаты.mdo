@@ -28,4 +28,6 @@
   <content>InformationRegister.BKM_СведенияОбОтпусках</content>
   <content>Report.BKM_ВыработкаCпециалистов</content>
   <content>Report.BKM_АнализВыставленныхАктов</content>
+  <content>Report.BKM_РасчетыССотрудниками</content>
+  <content>Report.BKM_РасходЗапланированныхОтпусков</content>
 </mdclass:Subsystem>

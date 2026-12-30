@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d5aee1db-3666-49df-83dd-cd5e46ec5df1">
+  <name>BKM_ИспользованиеОтчетаАнализРасчетыССотрудниками</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использование отчета анализ выставленных актов</value>
+  </synonym>
+</mdclass:Role>
